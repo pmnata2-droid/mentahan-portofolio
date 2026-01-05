@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UI / UX Design - Project</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind Config -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            pinkDark: '#ec4899',
+            bgDark: '#0f172a'
+          },
+          animation: {
+            fade: 'fadeIn 1.2s ease-out forwards'
+          },
+          keyframes: {
+            fadeIn: {
+              '0%': { opacity: '0', transform: 'translateY(20px)' },
+              '100%': { opacity: '1', transform: 'translateY(0)' }
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-bgDark text-gray-200 min-h-screen">
+
+  <!-- ================= HEADER ================= -->
+  <header class="sticky top-0 z-50 bg-bgDark/80 backdrop-blur border-b border-pink-500/30">
+    <nav class="max-w-6xl mx-auto flex justify-center gap-6 py-4">
+      <a href="index.html" class="hover:text-pink-400 transition">Home</a>
+      <a href="about.html" class="hover:text-pink-400 transition">About</a>
+      <a href="skills.html" class="hover:text-pink-400 transition">Skills</a>
+      <a href="projects.html"
+         class="text-pink-400 font-semibold relative after:block after:h-[2px] after:bg-pink-400 after:w-full after:mt-1">
+        Projects
+      </a>
+      <a href="contact.html" class="hover:text-pink-400 transition">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ================= CONTENT ================= -->
+  <section class="max-w-5xl mx-auto px-6 py-20 animate-fade">
+
+    <!-- ===== TITLE BOX ===== -->
+    <div class="flex justify-center mb-10">
+      <h1
+        class="px-8 py-3 text-3xl md:text-4xl font-bold
+               text-pink-400 border border-pink-400
+               rounded-2xl shadow-lg shadow-pink-500/30
+               bg-slate-900">
+        UI / UX Design
+      </h1>
+    </div>
+
+    <!-- ===== GALLERY ===== -->
+    <div class="grid grid-cols-2 md:grid-cols-3 gap-4 mb-12">
+      <img src="uiux1.png" onclick="openImage(this.src)"
+           class="cursor-pointer rounded-xl shadow-lg shadow-pink-500/20 hover:scale-105 transition" />
+
+      <img src="uiux2.png" onclick="openImage(this.src)"
+           class="cursor-pointer rounded-xl shadow-lg shadow-pink-500/20 hover:scale-105 transition" />
+
+      <img src="uiux3.png" onclick="openImage(this.src)"
+           class="cursor-pointer rounded-xl shadow-lg shadow-pink-500/20 hover:scale-105 transition" />
+    </div>
+
+    <!-- ===== DESCRIPTION ===== -->
+    <div class="bg-slate-900 rounded-2xl p-6 shadow-lg shadow-pink-500/20 space-y-4">
+      <p>
+        <strong class="text-pink-400">Deskripsi</strong><br>
+        Project ini menampilkan kemampuan saya dalam desain UI/UX
+        untuk menciptakan pengalaman pengguna yang mudah, cepat,
+        dan nyaman dengan fokus pada desain visual yang estetis
+        dan fungsional.
+      </p>
+
+      <p>
+        <strong class="text-pink-400">Peran</strong><br>
+        UI/UX Designer dan pengujian pengalaman pengguna.
+      </p>
+
+      <p>
+        <strong class="text-pink-400">Teknologi</strong><br>
+        Figma.
+      </p>
+
+      <p>
+        <strong class="text-pink-400">Hasil</strong><br>
+        Menghasilkan desain yang responsif dan estetis serta
+        meningkatkan kenyamanan dan efisiensi pengalaman pengguna.
+      </p>
+    </div>
+
+    <!-- ===== BACK BUTTON ===== -->
+    <div class="text-center mt-10">
+      <a href="projects.html"
+         class="inline-block px-6 py-2 rounded-full border border-pink-400 text-pink-400
+                hover:bg-pink-400 hover:text-bgDark transition">
+        ← Kembali ke Projects
+      </a>
+    </div>
+
+  </section>
+
+  <!-- ================= IMAGE MODAL ================= -->
+  <div id="imageModal"
+       class="fixed inset-0 bg-black/80 hidden items-center justify-center z-50">
+
+    <div class="relative max-w-4xl w-full px-4 animate-fade">
+      <img id="modalImage"
+           class="rounded-2xl shadow-xl shadow-pink-500/40 mx-auto max-h-[90vh]" />
+
+      <button onclick="closeImage()"
+              class="absolute top-4 right-6 text-white text-3xl hover:text-pink-400 transition">
+        ✕
+      </button>
+    </div>
+  </div>
+
+  <!-- ================= SCRIPT ================= -->
+  <script>
+    function openImage(src) {
+      document.getElementById('modalImage').src = src;
+      document.getElementById('imageModal').classList.remove('hidden');
+      document.getElementById('imageModal').classList.add('flex');
+    }
+
+    function closeImage() {
+      document.getElementById('imageModal').classList.add('hidden');
+      document.getElementById('imageModal').classList.remove('flex');
+    }
+
+    document.getElementById('imageModal').addEventListener('click', function(e) {
+      if (e.target === this) closeImage();
+    });
+  </script>
+
+</body>
+</html>

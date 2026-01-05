@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact - Sabrina</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind Config -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            pinkDark: '#ec4899',
+            bgDark: '#0f172a'
+          },
+          animation: {
+            fade: 'fadeIn 1.2s ease-out forwards',
+            slide: 'slideUp 1s ease-out forwards'
+          },
+          keyframes: {
+            fadeIn: {
+              '0%': { opacity: '0' },
+              '100%': { opacity: '1' }
+            },
+            slideUp: {
+              '0%': { opacity: '0', transform: 'translateY(30px)' },
+              '100%': { opacity: '1', transform: 'translateY(0)' }
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-bgDark text-gray-200 min-h-screen overflow-x-hidden">
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="sticky top-0 z-50 bg-bgDark/80 backdrop-blur border-b border-pink-500/30">
+    <nav class="max-w-6xl mx-auto flex justify-center gap-6 py-4">
+      <a href="index.html" class="hover:text-pink-400 transition">Home</a>
+      <a href="about.html" class="hover:text-pink-400 transition">About</a>
+      <a href="skills.html" class="hover:text-pink-400 transition">Skills</a>
+      <a href="projects.html" class="hover:text-pink-400 transition">Projects</a>
+      <a href="contact.html"
+         class="text-pink-400 font-semibold relative after:block after:h-[2px] after:bg-pink-400 after:w-full after:mt-1">
+        Contact
+      </a>
+    </nav>
+  </header>
+
+  <!-- ================= CONTACT ================= -->
+  <section class="max-w-5xl mx-auto px-6 py-24 animate-fade">
+
+    <!-- TITLE BOX -->
+    <div class="flex justify-center mb-8 animate-slide">
+      <div class="inline-block px-10 py-6 rounded-3xl
+                  bg-slate-900 border border-pink-500/40
+                  shadow-xl shadow-pink-500/30">
+        <h1 class="text-4xl md:text-5xl font-bold text-pink-400 text-center">
+          Contact Me
+        </h1>
+      </div>
+    </div>
+
+    <p class="text-center text-gray-300 mb-14">
+      Jika ingin menghubungi saya, silakan melalui media berikut
+    </p>
+
+    <!-- CONTACT CARDS -->
+    <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-8 animate-slide">
+
+      <!-- EMAIL -->
+      <a href="mailto:pmnata2@gmail.com"
+         class="group bg-slate-900 rounded-2xl p-6 text-center
+                shadow-lg shadow-pink-500/20
+                hover:shadow-pink-500/40 hover:-translate-y-2 transition">
+
+        <div class="text-5xl mb-4">📧</div>
+        <h3 class="text-pink-400 font-semibold text-lg mb-1">Email</h3>
+        <p class="text-gray-300 text-sm group-hover:text-pink-300 transition">
+          pmnata2@gmail.com
+        </p>
+      </a>
+
+      <!-- INSTAGRAM -->
+      <a href="https://instagram.com/sabrina.d_pm" target="_blank"
+         class="group bg-slate-900 rounded-2xl p-6 text-center
+                shadow-lg shadow-pink-500/20
+                hover:shadow-pink-500/40 hover:-translate-y-2 transition">
+
+        <div class="text-5xl mb-4">📸</div>
+        <h3 class="text-pink-400 font-semibold text-lg mb-1">Instagram</h3>
+        <p class="text-gray-300 text-sm group-hover:text-pink-300 transition">
+          @sabrina.d_pm
+        </p>
+      </a>
+
+      <!-- WHATSAPP -->
+      <a href="https://wa.me/6289792122244" target="_blank"
+         class="group bg-slate-900 rounded-2xl p-6 text-center
+                shadow-lg shadow-pink-500/20
+                hover:shadow-pink-500/40 hover:-translate-y-2 transition">
+
+        <div class="text-5xl mb-4">📱</div>
+        <h3 class="text-pink-400 font-semibold text-lg mb-1">WhatsApp</h3>
+        <p class="text-gray-300 text-sm group-hover:text-pink-300 transition">
+          0897-9212-2244
+        </p>
+      </a>
+
+    </div>
+
+    <!-- ================= BACK TO HOME ================= -->
+    <div class="mt-20 flex justify-center animate-slide">
+      <a href="index.html"
+         class="group bg-slate-900 border border-pink-500/40
+                rounded-2xl px-8 py-4 shadow-lg shadow-pink-500/20
+                hover:bg-pink-500/10 hover:shadow-pink-500/40
+                hover:scale-[1.03] transition duration-300">
+
+        <div class="flex items-center gap-4">
+          <span class="text-pink-400 text-xl group-hover:-translate-x-1 transition">
+            ←
+          </span>
+
+          <div class="text-left">
+            <p class="text-pink-400 font-semibold text-lg">
+              Kembali ke Home
+            </p>
+            <p class="text-gray-400 text-sm">
+              Halaman utama portfolio
+            </p>
+          </div>
+
+          <span class="text-2xl">🏠</span>
+        </div>
+
+      </a>
+    </div>
+
+  </section>
+
+</body>
+</html>
